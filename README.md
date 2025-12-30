@@ -1,5 +1,34 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>AI-powered applications (LLMs, RAG pipelines, embeddings, vector databases)<br>Personal AI projects for GitHub (task management, content generation, automation)<br>Exploring AI-driven content creation (YouTube, short-form video automation)<br>👯 I’m looking to collaborate on<br>Open-source AI projects (LLMs, RAG, agents, AI tools)<br>Full-stack + AI products (Node.js, NestJS, Angular/React, Python)<br>SaaS ideas powered by AI (productivity, content, healthcare, education)<br>🤝 I’m looking for help with<br>Advanced RAG architectures & evaluation<br>Scaling AI apps (cost optimization, performance, deployment)<br>AI product UX & go-to-market strategies<br>🌱 I’m currently learning<br>LLM internals (tokens, context windows, cost control)<br>Embeddings, vector databases (Chroma, FAISS, Pinecone)<br>Fine-tuning & AI agents<br>AI video & content automation pipelines<br>💬 Ask me about<br>JavaScript, Node.js, NestJS, Angular<br>Backend architecture & APIs<br>Databases: PostgreSQL, MongoDB<br>AI project setup for beginners<br>Building real-world projects for GitHub & portfolios<br>⚡ Fun fact<br>I’m transitioning from traditional full-stack development to AI-first products and documenting everything so others can learn faster 🚀
+🔭 I’m currently working on<br>
+* AI-powered applications (LLMs, RAG pipelines, embeddings, vector databases)<br>
+* Personal AI projects for GitHub (task management, content generation, automation)<br>
+* Exploring AI-driven content creation (YouTube, short-form video automation)<br>
+
+👯 I’m looking to collaborate on<br>
+* Open-source AI projects (LLMs, RAG, agents, AI tools)<br>
+* Full-stack + AI products (Node.js, NestJS, Angular/React, Python)<br>
+* SaaS ideas powered by AI (productivity, content, healthcare, education)<br>
+
+🤝 I’m looking for help with<br>
+* Advanced RAG architectures & evaluation<br>
+* Scaling AI apps (cost optimization, performance, deployment)<br>
+* AI product UX & go-to-market strategies<br>
+
+🌱 I’m currently learning<br>
+* LLM internals (tokens, context windows, cost control)<br>
+* Embeddings, vector databases (Chroma, FAISS, Pinecone)<br>
+* Fine-tuning & AI agents<br>
+* AI video & content automation pipelines<br>
+
+💬 Ask me about<br>
+* JavaScript, Node.js, NestJS, Angular<br>
+* Backend architecture & APIs<br>
+* Databases: PostgreSQL, MongoDB<br>
+* AI project setup for beginners<br>
+* Building real-world projects for GitHub & portfolios<br>
+
+⚡ Fun fact<br>
+* I’m transitioning from traditional full-stack development to AI-first products and documenting everything so others can learn faster 🚀
 
 
 ## 🌐 Socials:
